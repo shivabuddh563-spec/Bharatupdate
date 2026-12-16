@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>भारत अपडेट (Bharat Update) - सरकारी योजनाएं और पर्सनल फाइनेंस गाइड</title>
-  <meta name="description" content="भारत अपडेट पर पाएं केंद्र व राज्य की सरकारी योजनाओं, पीएम किसान, आयुष्मान कार्ड, UPI नियमों और पोस्ट ऑफिस बचत योजनाओं की प्रमाणित जानकारी सरल हिंदी में।">
-  <meta name="robots" content="index, follow">
+  <meta name="description" content="भारत अपडेट पर पाएं केंद्र व राज्य की सरकारी योजनाओं, पीएम किसान, UPI नियमों और पर्सनल फाइनेंस की प्रमाणित जानकारी सरल हिंदी में।">
   <link rel="canonical" href="https://shivabuddh563-spec.github.io/bharat-update/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -147,6 +146,11 @@
       color: #0f172a;
       line-height: 1.45;
     }
+    .card h2 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .card h2 a:hover { color: var(--primary); }
     .card p {
       font-size: 0.92rem;
       color: var(--muted);
@@ -164,92 +168,11 @@
     .read-btn {
       background: var(--primary);
       color: #fff;
-      border: none;
+      text-decoration: none;
       padding: 6px 14px;
       border-radius: 6px;
-      font-family: inherit;
       font-weight: 600;
-      cursor: pointer;
-    }
-    .article-view {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-      display: none;
-    }
-    .back-btn {
-      background: #f1f5f9;
-      border: none;
-      padding: 7px 14px;
-      border-radius: 6px;
-      font-family: inherit;
-      font-weight: 600;
-      cursor: pointer;
-      margin-bottom: 16px;
-    }
-    .article-view h1 { font-size: 1.65rem; color: #0f172a; margin-bottom: 12px; line-height: 1.4; }
-    .verified-box {
-      background: #f8fafc;
-      border-left: 4px solid var(--trust-text);
-      padding: 10px 14px;
       font-size: 0.85rem;
-      margin-bottom: 18px;
-      color: #334155;
-    }
-    .article-body h3 { color: var(--primary); margin: 22px 0 8px; font-size: 1.2rem; }
-    .article-body p { margin-bottom: 14px; font-size: 1.02rem; }
-    .article-body ul, .article-body ol { margin: 0 0 16px 22px; }
-    .article-body li { margin-bottom: 6px; }
-    .article-body table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 16px 0;
-      font-size: 0.94rem;
-    }
-    .article-body th, .article-body td {
-      border: 1px solid var(--border);
-      padding: 10px;
-      text-align: left;
-    }
-    .article-body th { background: #eff6ff; color: var(--primary); }
-    .faq-item {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 15px;
-      margin-bottom: 10px;
-    }
-    .source-box {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      padding: 12px 16px;
-      border-radius: 8px;
-      margin-top: 20px;
-      font-size: 0.9rem;
-    }
-    .author-box {
-      margin-top: 26px;
-      padding: 16px;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      display: flex;
-      gap: 14px;
-      align-items: center;
-    }
-    .author-avatar {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      background: var(--primary);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 1.2rem;
-      flex-shrink: 0;
     }
     aside .widget {
       background: var(--card);
@@ -273,15 +196,12 @@
       font-family: inherit;
       font-size: 0.95rem;
     }
-    .trust-list { list-style: none; font-size: 0.9rem; }
-    .trust-list li { margin-bottom: 8px; }
-    .sidebar-links { list-style: none; }
-    .sidebar-links li { margin-bottom: 8px; }
+    .trust-list, .sidebar-links { list-style: none; font-size: 0.9rem; }
+    .trust-list li, .sidebar-links li { margin-bottom: 8px; }
     .sidebar-links a {
       color: var(--primary);
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.92rem;
     }
     .sidebar-links a:hover { text-decoration: underline; }
     footer {
@@ -314,34 +234,6 @@
       font-size: 0.85rem;
       color: #94a3b8;
     }
-    /* Cookie Banner */
-    .cookie-bar {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: #0f172a;
-      color: #f8fafc;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      z-index: 999;
-      font-size: 0.88rem;
-      border-top: 2px solid var(--accent);
-    }
-    .cookie-btn {
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 7px 18px;
-      border-radius: 6px;
-      font-family: inherit;
-      font-weight: 600;
-      cursor: pointer;
-    }
   </style>
 </head>
 <body>
@@ -360,9 +252,9 @@
         </div>
       </a>
       <nav>
-        <button class="nav-btn active" onclick="filterPosts('all', this)">सभी लेख</button>
-        <button class="nav-btn" onclick="filterPosts('सरकारी योजनाएं', this)">सरकारी योजनाएं</button>
-        <button class="nav-btn" onclick="filterPosts('फाइनेंस और UPI', this)">फाइनेंस और UPI</button>
+        <button class="nav-btn active" onclick="filterCards('all', this)">सभी लेख</button>
+        <button class="nav-btn" onclick="filterCards('सरकारी योजनाएं', this)">सरकारी योजनाएं</button>
+        <button class="nav-btn" onclick="filterCards('फाइनेंस और UPI', this)">फाइनेंस और UPI</button>
         <a href="about.html" class="nav-link">हमारे बारे में</a>
         <a href="contact.html" class="nav-link">संपर्क करें</a>
       </nav>
@@ -376,14 +268,43 @@
         <div><strong>संपादकीय मानक:</strong> भारत अपडेट पर प्रकाशित हर लेख सरकारी नोटिफिकेशन और आधिकारिक वेबसाइट की जांच के बाद सरल हिंदी में लिखा जाता है।</div>
       </div>
 
-      <div id="postsList" class="posts-grid"></div>
-      <article id="articleView" class="article-view"></article>
+      <div id="postsList" class="posts-grid">
+
+        <!-- ARTICLE 1 CARD -->
+        <article class="card" data-cat="सरकारी योजनाएं">
+          <div>
+            <span class="cat-tag">सरकारी योजनाएं</span>
+            <h2><a href="pm-kisan-kist.html">पीएम किसान की किस्त खाते में क्यों नहीं आ रही? बैंक में आधार लिंक होने के बावजूद पैसा रुकने का असली कारण और समाधान</a></h2>
+            <p>कई किसानों का e-KYC और खतौनी सही होने के बाद भी ₹2,000 की किस्त रुक जाती है। जानें बैंक की NPCI DBT मैपिंग और फार्मर आईडी से जुड़ा जरूरी नियम।</p>
+          </div>
+          <div class="card-meta">
+            <span>अपडेट: 16 दिसंबर 2026</span>
+            <a href="pm-kisan-kist.html" class="read-btn">पूरा पढ़ें →</a>
+          </div>
+        </article>
+
+        <!-- ARTICLE 2 CARD -->
+        <article class="card" data-cat="फाइनेंस और UPI">
+          <div>
+            <span class="cat-tag">फाइनेंस और UPI</span>
+            <h2><a href="upi-autopay-band-kaise-kare.html">खाते से बिना पूछे कट रहे हैं ₹99 या ₹199? ₹1 वाले फ्री ट्रायल के जाल से बचें और 1 मिनट में बंद करें UPI AutoPay</a></h2>
+            <p>कई बार हम किसी ऐप का ₹1 या ₹2 का ट्रायल लेते हैं और अगले महीने से खाते से अपने आप पैसे कटने लगते हैं। जानें RBI के ई-मैंडेट नियम और बंद करने का तरीका।</p>
+          </div>
+          <div class="card-meta">
+            <span>अपडेट: 16 दिसंबर 2026</span>
+            <a href="upi-autopay-band-kaise-kare.html" class="read-btn">पूरा पढ़ें →</a>
+          </div>
+        </article>
+
+        <!-- NAYA ARTICLE ADD KARNE KE LIYE UPAR WALA <article> BLOCK COPY KARKE PASTE KAREIN -->
+
+      </div>
     </main>
 
     <aside>
       <div class="widget">
         <h3>लेख खोजें (Search)</h3>
-        <input type="text" id="searchInput" class="search-input" placeholder="योजना या बैंकिंग लिखें..." onkeyup="searchPosts()">
+        <input type="text" id="searchInput" class="search-input" placeholder="योजना या बैंकिंग लिखें..." onkeyup="searchCards()">
       </div>
 
       <div class="widget">
@@ -438,101 +359,21 @@
     </div>
   </footer>
 
-  <div id="cookieBar" class="cookie-bar">
-    <div>हम आपके ब्राउज़िंग अनुभव को बेहतर बनाने और प्रासंगिक विज्ञापन दिखाने के लिए कुकीज़ (Cookies) का उपयोग करते हैं। <a href="privacy-policy.html" style="color:#fbbf24;">अधिक जानें</a></div>
-    <button class="cookie-btn" onclick="acceptCookies()">स्वीकार करें</button>
-  </div>
-
-  <script src="posts.js"></script>
   <script>
-    if (localStorage.getItem('bu_cookie_ok')) {
-      document.getElementById('cookieBar').style.display = 'none';
-    }
-    function acceptCookies() {
-      localStorage.setItem('bu_cookie_ok', '1');
-      document.getElementById('cookieBar').style.display = 'none';
-    }
-
-    function renderPosts(list) {
-      const container = document.getElementById('postsList');
-      const articleView = document.getElementById('articleView');
-      articleView.style.display = 'none';
-      container.style.display = 'grid';
-      container.innerHTML = '';
-
-      if (list.length === 0) {
-        container.innerHTML = '<p>कोई लेख नहीं मिला। कृपया दूसरा शब्द खोजें।</p>';
-        return;
-      }
-
-      list.forEach(post => {
-        const card = document.createElement('div');
-        card.className = 'card';
-        card.innerHTML = `
-          <div>
-            <span class="cat-tag">${post.category}</span>
-            <h2>${post.title}</h2>
-            <p>${post.excerpt}</p>
-          </div>
-          <div class="card-meta">
-            <span>अपडेट: ${post.date}</span>
-            <button class="read-btn" onclick="openPost('${post.id}')">पूरा पढ़ें →</button>
-          </div>
-        `;
-        container.appendChild(card);
+    function filterCards(cat, btn) {
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#postsList .card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
       });
     }
-
-    function filterPosts(cat, btn) {
-      if (btn) {
-        document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-      }
-      const filtered = cat === 'all' ? BLOG_POSTS : BLOG_POSTS.filter(p => p.category === cat);
-      renderPosts(filtered);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    function searchPosts() {
+    function searchCards() {
       const q = document.getElementById('searchInput').value.toLowerCase();
-      const filtered = BLOG_POSTS.filter(p =>
-        p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q)
-      );
-      renderPosts(filtered);
+      document.querySelectorAll('#postsList .card').forEach(card => {
+        card.style.display = card.innerText.toLowerCase().includes(q) ? 'flex' : 'none';
+      });
     }
-
-    function openPost(id) {
-      const post = BLOG_POSTS.find(p => p.id === id);
-      if (!post) return;
-      const container = document.getElementById('postsList');
-      const articleView = document.getElementById('articleView');
-      container.style.display = 'none';
-      articleView.style.display = 'block';
-
-      articleView.innerHTML = `
-        <button class="back-btn" onclick="filterPosts('all', document.querySelector('.nav-btn'))">← सभी लेखों पर वापस जाएं</button>
-        <span class="cat-tag">${post.category}</span>
-        <h1>${post.title}</h1>
-        <div class="verified-box">
-          <strong>प्रमाणित जानकारी:</strong> लेखक - सेवाराम (Sevaram) | अंतिम अपडेट: ${post.date} | पढ़ने का समय: 5 मिनट
-        </div>
-        <div class="article-body">${post.content}</div>
-        <div class="source-box">
-          <strong>आधिकारिक स्रोत (Official Source):</strong> ${post.source}
-        </div>
-        <div class="author-box">
-          <div class="author-avatar">से</div>
-          <div>
-            <strong>लेखक: सेवाराम (Sevaram) — संस्थापक एवं संपादक, भारत अपडेट</strong>
-            <p style="font-size:0.88rem; color:#475569; margin-top:4px;">सेवाराम भारत की सरकारी योजनाओं, डिजिटल बैंकिंग और नागरिक सेवाओं का गहन अध्ययन कर आम नागरिकों के लिए सरल व प्रमाणित हिंदी मार्गदर्शिका लिखते हैं।</p>
-          </div>
-        </div>
-      `;
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    renderPosts(BLOG_POSTS);
   </script>
 </body>
-  </html>
+    </html>
   
