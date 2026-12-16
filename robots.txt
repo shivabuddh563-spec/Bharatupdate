@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shivabuddh563-spec.github.io/bharat-update/sitemap.xml
