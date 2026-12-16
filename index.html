@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>भारत अपडेट (Bharat Update) - सरकारी योजनाएं, बैंकिंग और डिजिटल इंडिया गाइड</title>
-  <meta name="description" content="भारत अपडेट पर पाएं केंद्र व राज्य की सरकारी योजनाओं, पीएम किसान, आवास योजना, UPI नियमों और पर्सनल फाइनेंस की सटीक व प्रमाणित जानकारी हिंदी में।">
+  <title>भारत अपडेट (Bharat Update) - सरकारी योजनाएं और पर्सनल फाइनेंस गाइड</title>
+  <meta name="description" content="भारत अपडेट पर पाएं केंद्र व राज्य की सरकारी योजनाओं, पीएम किसान, आयुष्मान कार्ड, UPI नियमों और पोस्ट ऑफिस बचत योजनाओं की प्रमाणित जानकारी सरल हिंदी में।">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shivabuddh563-spec.github.io/bharat-update/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
@@ -24,9 +26,8 @@
       font-family: 'Noto Sans Devanagari', sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.75;
+      line-height: 1.8;
     }
-    /* Top Trust Bar */
     .top-bar {
       background: #092846;
       color: #e2e8f0;
@@ -34,7 +35,6 @@
       padding: 6px 16px;
       text-align: center;
     }
-    /* Header */
     header {
       background: var(--card);
       border-bottom: 3px solid var(--accent);
@@ -70,8 +70,8 @@
     }
     .logo-text h1 { font-size: 1.35rem; line-height: 1.2; }
     .logo-text span { font-size: 0.78rem; color: var(--muted); display: block; }
-    nav { display: flex; gap: 8px; flex-wrap: wrap; }
-    .nav-btn {
+    nav { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .nav-btn, .nav-link {
       background: transparent;
       border: 1px solid var(--border);
       padding: 6px 14px;
@@ -81,14 +81,14 @@
       font-weight: 600;
       cursor: pointer;
       color: var(--text);
+      text-decoration: none;
       transition: 0.2s;
     }
-    .nav-btn.active, .nav-btn:hover {
+    .nav-btn.active, .nav-btn:hover, .nav-link:hover {
       background: var(--primary);
       color: #fff;
       border-color: var(--primary);
     }
-    /* Main Container */
     .container {
       max-width: 1120px;
       margin: 24px auto;
@@ -100,7 +100,6 @@
     @media (max-width: 860px) {
       .container { grid-template-columns: 1fr; }
     }
-    /* Trust Banner */
     .trust-strip {
       background: var(--trust-bg);
       border: 1px solid #a7f3d0;
@@ -113,7 +112,6 @@
       align-items: center;
       gap: 10px;
     }
-    /* Post Grid */
     .posts-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -173,7 +171,6 @@
       font-weight: 600;
       cursor: pointer;
     }
-    /* Article Reader View */
     .article-view {
       background: var(--card);
       border: 1px solid var(--border);
@@ -200,10 +197,29 @@
       margin-bottom: 18px;
       color: #334155;
     }
-    .article-body h3 { color: var(--primary); margin: 20px 0 8px; font-size: 1.2rem; }
+    .article-body h3 { color: var(--primary); margin: 22px 0 8px; font-size: 1.2rem; }
     .article-body p { margin-bottom: 14px; font-size: 1.02rem; }
-    .article-body ul { margin: 0 0 16px 22px; }
+    .article-body ul, .article-body ol { margin: 0 0 16px 22px; }
     .article-body li { margin-bottom: 6px; }
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.94rem;
+    }
+    .article-body th, .article-body td {
+      border: 1px solid var(--border);
+      padding: 10px;
+      text-align: left;
+    }
+    .article-body th { background: #eff6ff; color: var(--primary); }
+    .faq-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 15px;
+      margin-bottom: 10px;
+    }
     .source-box {
       background: #fffbeb;
       border: 1px solid #fde68a;
@@ -212,7 +228,6 @@
       margin-top: 20px;
       font-size: 0.9rem;
     }
-    /* Author Box */
     .author-box {
       margin-top: 26px;
       padding: 16px;
@@ -236,7 +251,6 @@
       font-size: 1.2rem;
       flex-shrink: 0;
     }
-    /* Sidebar */
     aside .widget {
       background: var(--card);
       border: 1px solid var(--border);
@@ -261,7 +275,15 @@
     }
     .trust-list { list-style: none; font-size: 0.9rem; }
     .trust-list li { margin-bottom: 8px; }
-    /* Footer */
+    .sidebar-links { list-style: none; }
+    .sidebar-links li { margin-bottom: 8px; }
+    .sidebar-links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .sidebar-links a:hover { text-decoration: underline; }
     footer {
       background: #0f172a;
       color: #cbd5e1;
@@ -278,16 +300,12 @@
     footer h4 { color: #fff; margin-bottom: 10px; }
     .footer-links { list-style: none; }
     .footer-links li { margin-bottom: 6px; }
-    .footer-links button {
-      background: none;
-      border: none;
+    .footer-links a {
       color: #cbd5e1;
-      font-family: inherit;
+      text-decoration: none;
       font-size: 0.92rem;
-      cursor: pointer;
-      text-align: left;
     }
-    .footer-links button:hover { color: #fff; text-decoration: underline; }
+    .footer-links a:hover { color: #fff; text-decoration: underline; }
     .copyright {
       text-align: center;
       border-top: 1px solid #334155;
@@ -295,6 +313,34 @@
       padding-top: 16px;
       font-size: 0.85rem;
       color: #94a3b8;
+    }
+    /* Cookie Banner */
+    .cookie-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      z-index: 999;
+      font-size: 0.88rem;
+      border-top: 2px solid var(--accent);
+    }
+    .cookie-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 7px 18px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
     }
   </style>
 </head>
@@ -306,7 +352,7 @@
 
   <header>
     <div class="nav-wrap">
-      <a href="#" class="logo" onclick="showHome(); return false;">
+      <a href="index.html" class="logo">
         <div class="logo-badge">भा</div>
         <div class="logo-text">
           <h1>भारत अपडेट</h1>
@@ -317,7 +363,8 @@
         <button class="nav-btn active" onclick="filterPosts('all', this)">सभी लेख</button>
         <button class="nav-btn" onclick="filterPosts('सरकारी योजनाएं', this)">सरकारी योजनाएं</button>
         <button class="nav-btn" onclick="filterPosts('फाइनेंस और UPI', this)">फाइनेंस और UPI</button>
-        <button class="nav-btn" onclick="openLegal('about')">हमारे बारे में</button>
+        <a href="about.html" class="nav-link">हमारे बारे में</a>
+        <a href="contact.html" class="nav-link">संपर्क करें</a>
       </nav>
     </div>
   </header>
@@ -351,11 +398,12 @@
 
       <div class="widget">
         <h3>महत्वपूर्ण पेज</h3>
-        <ul class="footer-links">
-          <li><button style="color:#0f3d68;font-weight:600;" onclick="openLegal('about')">• हमारे बारे में (About Us)</button></li>
-          <li><button style="color:#0f3d68;font-weight:600;" onclick="openLegal('editorial')">• संपादकीय नीति (Editorial Policy)</button></li>
-          <li><button style="color:#0f3d68;font-weight:600;" onclick="openLegal('contact')">• संपर्क करें (Contact Us)</button></li>
-          <li><button style="color:#0f3d68;font-weight:600;" onclick="openLegal('disclaimer')">• अस्वीकरण (Disclaimer)</button></li>
+        <ul class="sidebar-links">
+          <li><a href="about.html">• हमारे बारे में (About Us)</a></li>
+          <li><a href="contact.html">• संपर्क करें (Contact Us)</a></li>
+          <li><a href="privacy-policy.html">• प्राइवेसी पॉलिसी (Privacy Policy)</a></li>
+          <li><a href="disclaimer.html">• अस्वीकरण (Disclaimer)</a></li>
+          <li><a href="terms.html">• नियम व शर्तें (Terms & Conditions)</a></li>
         </ul>
       </div>
     </aside>
@@ -370,29 +418,40 @@
       <div>
         <h4>श्रेणियां (Categories)</h4>
         <ul class="footer-links">
-          <li><button onclick="filterPosts('सरकारी योजनाएं')">सरकारी योजनाएं (Govt Schemes)</button></li>
-          <li><button onclick="filterPosts('फाइनेंस और UPI')">फाइनेंस और UPI (Personal Finance)</button></li>
+          <li><a href="index.html">सरकारी योजनाएं (Govt Schemes)</a></li>
+          <li><a href="index.html">फाइनेंस और UPI (Personal Finance)</a></li>
         </ul>
       </div>
       <div>
         <h4>नीतियां व संपर्क</h4>
         <ul class="footer-links">
-          <li><button onclick="openLegal('about')">हमारे बारे में (About Us)</button></li>
-          <li><button onclick="openLegal('contact')">संपर्क करें (Contact Us)</button></li>
-          <li><button onclick="openLegal('privacy')">प्राइवेसी पॉलिसी (Privacy Policy)</button></li>
-          <li><button onclick="openLegal('disclaimer')">अस्वीकरण (Disclaimer)</button></li>
-          <li><button onclick="openLegal('terms')">नियम व शर्तें (Terms & Conditions)</button></li>
+          <li><a href="about.html">हमारे बारे में (About Us)</a></li>
+          <li><a href="contact.html">संपर्क करें (Contact Us)</a></li>
+          <li><a href="privacy-policy.html">प्राइवेसी पॉलिसी (Privacy Policy)</a></li>
+          <li><a href="disclaimer.html">अस्वीकरण (Disclaimer)</a></li>
+          <li><a href="terms.html">नियम व शर्तें (Terms & Conditions)</a></li>
         </ul>
       </div>
     </div>
     <div class="copyright">
-      © 2026 भारत अपडेट (Bharat Update) | संपादक एवं डेवलपर: सेवाराम (Sevaram) | सर्वाधिकार सुरक्षित।
+      © 2026 भारत अपडेट (Bharat Update) | संपादक एवं डेवलपर: सेवाराम (Sevaram) | बदायूं, उत्तर प्रदेश | सर्वाधिकार सुरक्षित।
     </div>
   </footer>
 
+  <div id="cookieBar" class="cookie-bar">
+    <div>हम आपके ब्राउज़िंग अनुभव को बेहतर बनाने और प्रासंगिक विज्ञापन दिखाने के लिए कुकीज़ (Cookies) का उपयोग करते हैं। <a href="privacy-policy.html" style="color:#fbbf24;">अधिक जानें</a></div>
+    <button class="cookie-btn" onclick="acceptCookies()">स्वीकार करें</button>
+  </div>
+
   <script src="posts.js"></script>
   <script>
-    let currentCategory = 'all';
+    if (localStorage.getItem('bu_cookie_ok')) {
+      document.getElementById('cookieBar').style.display = 'none';
+    }
+    function acceptCookies() {
+      localStorage.setItem('bu_cookie_ok', '1');
+      document.getElementById('cookieBar').style.display = 'none';
+    }
 
     function renderPosts(list) {
       const container = document.getElementById('postsList');
@@ -425,7 +484,6 @@
     }
 
     function filterPosts(cat, btn) {
-      currentCategory = cat;
       if (btn) {
         document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
@@ -452,11 +510,11 @@
       articleView.style.display = 'block';
 
       articleView.innerHTML = `
-        <button class="back-btn" onclick="showHome()">← सभी लेखों पर वापस जाएं</button>
+        <button class="back-btn" onclick="filterPosts('all', document.querySelector('.nav-btn'))">← सभी लेखों पर वापस जाएं</button>
         <span class="cat-tag">${post.category}</span>
         <h1>${post.title}</h1>
         <div class="verified-box">
-          <strong>प्रमाणित जानकारी:</strong> लेखक - सेवाराम (Sevaram) | अंतिम अपडेट: ${post.date} | पढ़ने का समय: 4 मिनट
+          <strong>प्रमाणित जानकारी:</strong> लेखक - सेवाराम (Sevaram) | अंतिम अपडेट: ${post.date} | पढ़ने का समय: 5 मिनट
         </div>
         <div class="article-body">${post.content}</div>
         <div class="source-box">
@@ -473,50 +531,8 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function showHome() {
-      filterPosts('all', document.querySelector('.nav-btn'));
-    }
-
-    function openLegal(type) {
-      const pages = {
-        about: {
-          title: 'हमारे बारे में (About Us)',
-          body: '<p><strong>भारत अपडेट (Bharat Update)</strong> एक स्वतंत्र हिंदी सूचना पोर्टल है। हमारा उद्देश्य देश के हर नागरिक तक केंद्र व राज्य सरकार की कल्याणकारी योजनाओं, डिजिटल बैंकिंग (UPI/RBI) नियमों और वित्तीय साक्षरता की सटीक जानकारी सरल हिंदी में पहुंचाना है।</p><p>इस वेबसाइट का संचालन एवं संपादन <strong>सेवाराम (Sevaram)</strong> द्वारा किया जाता है। हम किसी भी खबर या योजना को प्रकाशित करने से पहले संबंधित मंत्रालय या आधिकारिक पोर्टल से उसकी पुष्टि करते हैं।</p>'
-        },
-        editorial: {
-          title: 'संपादकीय नीति (Editorial & Fact-Check Policy)',
-          body: '<p>भारत अपडेट पर विश्वास हमारी सबसे बड़ी पूंजी है। हम निम्नलिखित नियमों का पालन करते हैं:</p><ul><li>प्रत्येक लेख के अंत में आधिकारिक वेबसाइट (.gov.in या RBI/NPCI) का संदर्भ दिया जाता है।</li><li>किसी भी प्रकार की अफवाह या बिना पुष्टि की जानकारी प्रकाशित नहीं की जाती।</li><li>योजनाओं की पात्रता या नियमों में बदलाव होने पर पुराने लेखों को तुरंत अपडेट किया जाता है।</li></ul>'
-        },
-        contact: {
-          title: 'संपर्क करें (Contact Us)',
-          body: '<p>यदि आपको किसी लेख में कोई सुझाव देना है, किसी योजना के बारे में प्रश्न पूछना है या विज्ञापन/सहयोग के लिए संपर्क करना है, तो आप हमें नीचे दिए गए माध्यमों से संपर्क कर सकते हैं:</p><ul><li><strong>संपादक:</strong> सेवाराम (Sevaram)</li><li><strong>स्थान:</strong> बदायूं, उत्तर प्रदेश, भारत</li><li><strong>ईमेल:</strong> contact@bharatupdate.in (अपना सक्रिय ईमेल यहां जोड़ें)</li><li><strong>प्रतिक्रिया समय:</strong> 24 से 48 कार्य घंटों के भीतर</li></ul>'
-        },
-        privacy: {
-          title: 'प्राइवेसी पॉलिसी (Privacy Policy)',
-          body: '<p>भारत अपडेट अपने पाठकों की गोपनीयता का पूरा सम्मान करता है। हम अपने पाठकों से कोई भी संवेदनशील व्यक्तिगत जानकारी (जैसे आधार नंबर, बैंक पासवर्ड या ओटीपी) कभी नहीं मांगते।</p><p>वेबसाइट के अनुभव को बेहतर बनाने और Google AdSense विज्ञापनों को दिखाने के लिए मानक कुकीज़ (Cookies) का उपयोग किया जा सकता है। आप अपने ब्राउज़र की सेटिंग से कुकीज़ को नियंत्रित कर सकते हैं।</p>'
-        },
-        disclaimer: {
-          title: 'अस्वीकरण (Disclaimer)',
-          body: '<p><strong>महत्वपूर्ण सूचना:</strong> भारत अपडेट (Bharat Update) कोई सरकारी वेबसाइट नहीं है और न ही इसका किसी सरकारी मंत्रालय या विभाग से सीधा संबंध है।</p><p>इस वेबसाइट पर दी गई सभी जानकारियां केवल शैक्षणिक और जागरूकता के उद्देश्य से आधिकारिक समाचारों व सरकारी पोर्टल्स के आधार पर तैयार की गई हैं। किसी भी योजना में आवेदन या वित्तीय निवेश करने से पहले कृपया संबंधित आधिकारिक वेबसाइट पर जाकर स्वयं पुष्टि अवश्य करें।</p>'
-        },
-        terms: {
-          title: 'नियम व शर्तें (Terms & Conditions)',
-          body: '<p>भारत अपडेट वेबसाइट का उपयोग करके आप हमारी शर्तों से सहमत होते हैं। इस वेबसाइट पर प्रकाशित सभी हिंदी लेखों का कॉपीराइट भारत अपडेट के पास सुरक्षित है। बिना अनुमति के सामग्री की नकल (Copy-Paste) करना प्रतिबंधित है।</p>'
-        }
-      };
-      const page = pages[type];
-      document.getElementById('postsList').style.display = 'none';
-      const articleView = document.getElementById('articleView');
-      articleView.style.display = 'block';
-      articleView.innerHTML = `
-        <button class="back-btn" onclick="showHome()">← मुख्य पृष्ठ पर जाएं</button>
-        <h1>${page.title}</h1>
-        <div class="article-body" style="margin-top:16px;">${page.body}</div>
-      `;
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
     renderPosts(BLOG_POSTS);
   </script>
 </body>
-</html>
+  </html>
+  
