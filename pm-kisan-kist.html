@@ -8,18 +8,50 @@
   <link rel="canonical" href="https://shivabuddh563-spec.github.io/bharat-update/pm-kisan-kist.html">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
+    * { box-sizing: border-box; }
     body { font-family: 'Noto Sans Devanagari', sans-serif; background: #f4f6f9; color: #1e293b; line-height: 1.8; margin: 0; }
-    header { background: #fff; border-bottom: 3px solid #e65100; padding: 14px 20px; }
+    header { background: #fff; border-bottom: 3px solid #e65100; padding: 14px 20px; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
     .header-inner { max-width: 900px; margin: auto; display: flex; justify-content: space-between; align-items: center; }
     .logo { font-size: 1.3rem; font-weight: 700; color: #0f3d68; text-decoration: none; }
     .container { max-width: 900px; margin: 24px auto; background: #fff; padding: 28px; border-radius: 12px; border: 1px solid #e2e8f0; }
-    .cat { background: #eff6ff; color: #0f3d68; font-size: 0.82rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
+    .cat { display: inline-block; background: #eff6ff; color: #0f3d68; font-size: 0.82rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; }
     h1 { font-size: 1.65rem; color: #0f172a; margin: 12px 0; line-height: 1.4; }
     .meta { background: #f8fafc; border-left: 4px solid #065f46; padding: 10px 14px; font-size: 0.86rem; margin-bottom: 20px; color: #334155; }
+    .banner {
+      background: linear-gradient(135deg, #0f3d68 0%, #1b5e20 100%);
+      color: #ffffff;
+      padding: 36px 24px;
+      border-radius: 12px;
+      margin: 18px 0 24px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      border-bottom: 5px solid #e65100;
+    }
+    .banner-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .banner-title { font-size: 1.8rem; font-weight: 700; line-height: 1.35; margin-bottom: 8px; }
+    .banner-sub { font-size: 1.05rem; color: #e2e8f0; margin-bottom: 14px; }
+    .banner-tag {
+      display: inline-block;
+      background: #e65100;
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
     h2, h3 { color: #0f3d68; margin: 22px 0 10px; }
     p, li { margin-bottom: 14px; font-size: 1.03rem; }
-    ul, ol { margin-left: 22px; }
-    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.95rem; }
+    ul, ol { margin-left: 22px; padding-left: 0; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.95rem; min-width: 500px; }
     th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; }
     th { background: #eff6ff; color: #0f3d68; }
     .faq { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; margin-bottom: 12px; }
@@ -27,6 +59,12 @@
     .author { margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; }
     footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 20px; margin-top: 40px; font-size: 0.88rem; }
     footer a { color: #fff; margin: 0 8px; text-decoration: none; }
+    @media (max-width: 600px) {
+      .container { margin: 12px; padding: 18px; }
+      h1 { font-size: 1.35rem; }
+      .banner { padding: 26px 16px; }
+      .banner-title { font-size: 1.4rem; }
+    }
   </style>
 </head>
 <body>
@@ -41,52 +79,62 @@
     <span class="cat">सरकारी योजनाएं</span>
     <h1>पीएम किसान की किस्त खाते में क्यों नहीं आ रही? बैंक में आधार लिंक होने के बावजूद पैसा रुकने का असली कारण और घर बैठे समाधान</h1>
     <div class="meta">
-      <strong>प्रमाणित जानकारी:</strong> लेखक - सेवाराम (Sevaram) | अपडेट: 16 दिसंबर 2026 | पढ़ने का समय: 5 मिनट
+      <strong>प्रमाणित जानकारी:</strong> लेखक - सेवाराम (Sevaram) | अपडेट: 17 दिसंबर 2026 | पढ़ने का समय: 5 मिनट
+    </div>
+
+    <!-- Bina Photo wala Auto Banner -->
+    <div class="banner">
+      <span class="banner-badge">🌾 सरकारी योजना गाइड 2026</span>
+      <div class="banner-title">पीएम किसान सम्मान निधि</div>
+      <div class="banner-sub">किस्त रुकने का असली कारण, e-KYC और बैंक NPCI DBT समाधान</div>
+      <div class="banner-tag">भारत अपडेट | प्रमाणित जानकारी</div>
     </div>
 
     <p>गाँव और कस्बों में अक्सर एक ही सवाल सबसे ज्यादा सुनने को मिलता है—<em>"भाई साहब, पिछली बार तो ₹2,000 आए थे, इस बार लिस्ट में नाम भी है, फिर भी खाते में पैसा क्यों नहीं आया?"</em> यदि आपके साथ भी ऐसा हुआ है, तो घबराने या बार-बार जनसेवा केंद्र (CSC) के चक्कर लगाने की जरूरत नहीं है।</p>
 
-    <p>अक्टूबर 2026 में 24वीं किस्त जारी होने के बाद अब सरकार आगामी 25वीं किस्त के लिए लाभार्थियों के रिकॉर्ड की सख्ती से जांच कर रही है। 90% मामलों में किस्त रुकने के पीछे कोई बड़ी तकनीकी खराबी नहीं, बल्कि बैंक और राजस्व रिकॉर्ड से जुड़ी एक छोटी-सी चूक होती है जिसे आप खुद सुधार सकते हैं।</p>
+    <p>अक्टूबर 2026 में 24वीं किस्त जारी होने के बाद अब सरकार आगामी 25वीं किस्त के लिए लाभार्थियों के रिकॉर्ड की सख्ती से जांच कर रही है। अधिकांश मामलों में किस्त रुकने के पीछे कोई बड़ी तकनीकी खराबी नहीं, बल्कि बैंक और राजस्व रिकॉर्ड से जुड़ी एक छोटी-सी चूक होती है जिसे आप खुद सुधार सकते हैं।</p>
 
     <h2>सबसे बड़ी गलतफहमी: "बैंक में आधार जमा है" बनाम "NPCI DBT मैपिंग"</h2>
     <p>ज्यादातर किसान भाई यही समझते हैं कि उन्होंने बैंक में आधार कार्ड की फोटोकॉपी जमा कर दी है, तो उनका खाता आधार से जुड़ गया। <strong>यहीं सबसे बड़ी गलती होती है।</strong> बैंक में आधार लिंक होना (KYC) और <strong>NPCI (National Payments Corporation of India) सर्वर पर आधार मैपिंग (DBT) सक्रिय होना</strong> दो बिल्कुल अलग बातें हैं।</p>
     <p>चूंकि पीएम किसान का पैसा अब खाता नंबर या IFSC कोड के बजाय सीधे <strong>आधार नंबर (Aadhaar Payment Bridge)</strong> से भेजा जाता है, इसलिए यदि आपके किसी पुराने या बंद पड़े बैंक खाते में पहले से NPCI मैपिंग सक्रिय है, तो पैसा नए खाते में आने के बजाय अटक जाता है।</p>
 
     <h2>किस्त आने के लिए ये 4 चीजें 'Yes' होना जरूरी हैं</h2>
-    <table>
-      <tr>
-        <th>स्टेटस का नाम</th>
-        <th>कहाँ से सही होगा?</th>
-        <th>व्यावहारिक सुझाव (हमारा अनुभव)</th>
-      </tr>
-      <tr>
-        <td><strong>1. Land Seeding (भूमि सत्यापन)</strong></td>
-        <td>लेखपाल / तहसील या कृषि विभाग कार्यालय</td>
-        <td>यदि यह 'No' दिख रहा है, तो खतौनी की नकल और आधार लेकर अपने हल्का लेखपाल या ब्लॉक कृषि कार्यालय में जमा करें।</td>
-      </tr>
-      <tr>
-        <td><strong>2. e-KYC Status</strong></td>
-        <td>मोबाइल OTP या नजदीकी CSC सेंटर</td>
-        <td>दिन के समय पोर्टल पर भीड़ रहती है; खुद मोबाइल से कर रहे हैं तो सुबह 8 बजे से पहले या रात 9 बजे के बाद करें, OTP तुरंत आता है।</td>
-      </tr>
-      <tr>
-        <td><strong>3. Aadhaar Bank Seeding</strong></td>
-        <td>आपकी बैंक शाखा या इंडिया पोस्ट पेमेंट्स बैंक (IPPB)</td>
-        <td>बैंक जाकर क्लर्क से स्पष्ट कहें—<em>"मेरे खाते में DBT / NPCI मैपर चालू कर दें"</em> (इसके लिए अलग से एक छोटा फॉर्म भरा जाता है)।</td>
-      </tr>
-      <tr>
-        <td><strong>4. Farmer ID (फार्मर रजिस्ट्री)</strong></td>
-        <td>राज्य का एग्रीस्टैक (AgriStack) पोर्टल या CSC</td>
-        <td>उत्तर प्रदेश, महाराष्ट्र, राजस्थान समेत कई राज्यों में किसानों के लिए फार्मर आईडी बनवाना अनिवार्य किया जा रहा है।</td>
-      </tr>
-    </table>
+    <div class="table-wrap">
+      <table>
+        <tr>
+          <th>स्टेटस का नाम</th>
+          <th>कहाँ से सही होगा?</th>
+          <th>व्यावहारिक सुझाव (हमारा अनुभव)</th>
+        </tr>
+        <tr>
+          <td><strong>1. Land Seeding (भूमि सत्यापन)</strong></td>
+          <td>लेखपाल / तहसील या कृषि विभाग कार्यालय</td>
+          <td>यदि यह 'No' दिख रहा है, तो खतौनी की नकल और आधार लेकर अपने हल्का लेखपाल या ब्लॉक कृषि कार्यालय में जमा करें।</td>
+        </tr>
+        <tr>
+          <td><strong>2. e-KYC Status</strong></td>
+          <td>मोबाइल OTP या नजदीकी CSC सेंटर</td>
+          <td>दिन के समय पोर्टल पर भीड़ रहती है; खुद मोबाइल से कर रहे हैं तो सुबह 8 बजे से पहले या रात 9 बजे के बाद करें, OTP तुरंत आता है।</td>
+        </tr>
+        <tr>
+          <td><strong>3. Aadhaar Bank Seeding</strong></td>
+          <td>आपकी बैंक शाखा या इंडिया पोस्ट पेमेंट्स बैंक (IPPB)</td>
+          <td>बैंक जाकर क्लर्क से स्पष्ट कहें—<em>"मेरे खाते में DBT / NPCI मैपर चालू कर दें"</em> (इसके लिए अलग से एक छोटा फॉर्म भरा जाता है)।</td>
+        </tr>
+        <tr>
+          <td><strong>4. Farmer ID (फार्मर रजिस्ट्री)</strong></td>
+          <td>राज्य का एग्रीस्टैक (AgriStack) पोर्टल या CSC</td>
+          <td>उत्तर प्रदेश, महाराष्ट्र, राजस्थान समेत कई राज्यों में किसानों के लिए फार्मर आईडी बनवाना अनिवार्य किया जा रहा है।</td>
+        </tr>
+      </table>
+    </div>
 
     <h2>बिना किसी की मदद के अपने फोन से असली समस्या कैसे पकड़ें?</h2>
     <ol>
       <li>अपने फोन के क्रोम ब्राउज़र में <strong>pmkisan.gov.in</strong> खोलें और थोड़ा नीचे स्क्रॉल करके <strong>'Know Your Status'</strong> पर टैप करें।</li>
       <li>अपना रजिस्ट्रेशन नंबर डालें। यदि नंबर याद नहीं है, तो ऊपर नीले रंग में लिखे <em>'Know your registration no.'</em> पर क्लिक करके अपना आधार नंबर डालें—ओटीपी आते ही आपका नंबर स्क्रीन पर दिख जाएगा।</li>
       <li>लॉगिन होने के बाद सबसे पहले <strong>'Eligibility Status'</strong> वाले बॉक्स को खोलें। यहाँ हरे रंग के तीन टिक दिखने चाहिए। जिस भी विकल्प के सामने लाल रंग का क्रॉस (No) लगा है, आपकी किस्त सिर्फ उसी वजह से रुकी है।</li>
-      <li>यदि बैंक में बार-बार जाने के बाद भी NPCI सीडिंग नहीं हो पा रही है, तो सबसे आसान रास्ता है कि अपने नजदीकी डाकघर (Post Office) में <strong>India Post Payments Bank (IPPB)</strong> का एक जीरो-बैलेंस DBT खाता खुलवा लें—यह खाता 24 से 48 घंटे में अपने आप NPCI से लिंक हो जाता है।</li>
+      <li>यदि बैंक में बार-बार जाने के बाद भी NPCI सीडिंग नहीं हो पा रही है, तो सबसे आसान रास्ता है कि अपने नजदीकी डाकघर (Post Office) में <strong>India Post Payments Bank (IPPB)</strong> का एक जीरो-बैलेंस DBT खाता खुलवा लें—यह खाता आमतौर पर 24 से 48 घंटे में अपने आप NPCI से लिंक हो जाता है।</li>
     </ol>
 
     <h2>अक्सर पूछे जाने वाले व्यावहारिक सवाल (FAQ)</h2>
@@ -118,9 +166,9 @@
     <a href="about.html">हमारे बारे में</a> |
     <a href="contact.html">संपर्क करें</a> |
     <a href="privacy-policy.html">प्राइवेसी पॉलिसी</a> |
-    <a href="disclaimer.html">अस्वीकरण</a>
+    <a href="disclaimer.html">अस्वीकरण</a> |
+    <a href="terms.html">नियम व शर्तें</a>
     <p style="margin-top:10px;">© 2026 भारत अपडेट (Bharat Update) | सर्वाधिकार सुरक्षित।</p>
   </footer>
 </body>
-  </html>
-  
+</html>
