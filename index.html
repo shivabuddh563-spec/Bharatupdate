@@ -130,6 +130,17 @@
       transform: translateY(-3px);
       box-shadow: 0 8px 20px rgba(0,0,0,0.07);
     }
+    .auto-banner {
+      color: #ffffff;
+      padding: 24px 14px;
+      border-radius: 8px;
+      text-align: center;
+      margin-bottom: 14px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .banner-badge { font-size: 0.75rem; opacity: 0.92; margin-bottom: 6px; }
+    .banner-title { font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+    .banner-sub { font-size: 0.82rem; color: #e2e8f0; margin-top: 4px; }
     .cat-tag {
       display: inline-block;
       background: #eff6ff;
@@ -146,16 +157,9 @@
       color: #0f172a;
       line-height: 1.45;
     }
-    .card h2 a {
-      color: inherit;
-      text-decoration: none;
-    }
+    .card h2 a { color: inherit; text-decoration: none; }
     .card h2 a:hover { color: var(--primary); }
-    .card p {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin-bottom: 14px;
-    }
+    .card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 14px; }
     .card-meta {
       display: flex;
       justify-content: space-between;
@@ -198,11 +202,7 @@
     }
     .trust-list, .sidebar-links { list-style: none; font-size: 0.9rem; }
     .trust-list li, .sidebar-links li { margin-bottom: 8px; }
-    .sidebar-links a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-    }
+    .sidebar-links a { color: var(--primary); text-decoration: none; font-weight: 600; }
     .sidebar-links a:hover { text-decoration: underline; }
     footer {
       background: #0f172a;
@@ -220,11 +220,7 @@
     footer h4 { color: #fff; margin-bottom: 10px; }
     .footer-links { list-style: none; }
     .footer-links li { margin-bottom: 6px; }
-    .footer-links a {
-      color: #cbd5e1;
-      text-decoration: none;
-      font-size: 0.92rem;
-    }
+    .footer-links a { color: #cbd5e1; text-decoration: none; font-size: 0.92rem; }
     .footer-links a:hover { color: #fff; text-decoration: underline; }
     .copyright {
       text-align: center;
@@ -252,9 +248,9 @@
         </div>
       </a>
       <nav>
-        <button class="nav-btn active" onclick="filterCards('all', this)">सभी लेख</button>
-        <button class="nav-btn" onclick="filterCards('सरकारी योजनाएं', this)">सरकारी योजनाएं</button>
-        <button class="nav-btn" onclick="filterCards('फाइनेंस और UPI', this)">फाइनेंस और UPI</button>
+        <button class="nav-btn active" onclick="filterPosts('all', this)">सभी लेख</button>
+        <button class="nav-btn" onclick="filterPosts('सरकारी योजनाएं', this)">सरकारी योजनाएं</button>
+        <button class="nav-btn" onclick="filterPosts('फाइनेंस और UPI', this)">फाइनेंस और UPI</button>
         <a href="about.html" class="nav-link">हमारे बारे में</a>
         <a href="contact.html" class="nav-link">संपर्क करें</a>
       </nav>
@@ -268,43 +264,13 @@
         <div><strong>संपादकीय मानक:</strong> भारत अपडेट पर प्रकाशित हर लेख सरकारी नोटिफिकेशन और आधिकारिक वेबसाइट की जांच के बाद सरल हिंदी में लिखा जाता है।</div>
       </div>
 
-      <div id="postsList" class="posts-grid">
-
-        <!-- ARTICLE 1 CARD -->
-        <article class="card" data-cat="सरकारी योजनाएं">
-          <div>
-            <span class="cat-tag">सरकारी योजनाएं</span>
-            <h2><a href="pm-kisan-kist.html">पीएम किसान की किस्त खाते में क्यों नहीं आ रही? बैंक में आधार लिंक होने के बावजूद पैसा रुकने का असली कारण और समाधान</a></h2>
-            <p>कई किसानों का e-KYC और खतौनी सही होने के बाद भी ₹2,000 की किस्त रुक जाती है। जानें बैंक की NPCI DBT मैपिंग और फार्मर आईडी से जुड़ा जरूरी नियम।</p>
-          </div>
-          <div class="card-meta">
-            <span>अपडेट: 16 दिसंबर 2026</span>
-            <a href="pm-kisan-kist.html" class="read-btn">पूरा पढ़ें →</a>
-          </div>
-        </article>
-
-        <!-- ARTICLE 2 CARD -->
-        <article class="card" data-cat="फाइनेंस और UPI">
-          <div>
-            <span class="cat-tag">फाइनेंस और UPI</span>
-            <h2><a href="upi-autopay-band-kaise-kare.html">खाते से बिना पूछे कट रहे हैं ₹99 या ₹199? ₹1 वाले फ्री ट्रायल के जाल से बचें और 1 मिनट में बंद करें UPI AutoPay</a></h2>
-            <p>कई बार हम किसी ऐप का ₹1 या ₹2 का ट्रायल लेते हैं और अगले महीने से खाते से अपने आप पैसे कटने लगते हैं। जानें RBI के ई-मैंडेट नियम और बंद करने का तरीका।</p>
-          </div>
-          <div class="card-meta">
-            <span>अपडेट: 16 दिसंबर 2026</span>
-            <a href="upi-autopay-band-kaise-kare.html" class="read-btn">पूरा पढ़ें →</a>
-          </div>
-        </article>
-
-        <!-- NAYA ARTICLE ADD KARNE KE LIYE UPAR WALA <article> BLOCK COPY KARKE PASTE KAREIN -->
-
-      </div>
+      <div id="postsList" class="posts-grid"></div>
     </main>
 
     <aside>
       <div class="widget">
         <h3>लेख खोजें (Search)</h3>
-        <input type="text" id="searchInput" class="search-input" placeholder="योजना या बैंकिंग लिखें..." onkeyup="searchCards()">
+        <input type="text" id="searchInput" class="search-input" placeholder="योजना या बैंकिंग लिखें..." onkeyup="searchPosts()">
       </div>
 
       <div class="widget">
@@ -359,21 +325,56 @@
     </div>
   </footer>
 
+  <!-- Sirf posts.js se saare cards aur auto-banner load honge -->
+  <script src="posts.js"></script>
   <script>
-    function filterCards(cat, btn) {
+    function renderPosts(list) {
+      const box = document.getElementById('postsList');
+      if (!list.length) {
+        box.innerHTML = '<p style="color:#64748b; grid-column:1/-1;">कोई लेख नहीं मिला।</p>';
+        return;
+      }
+      box.innerHTML = list.map(p => `
+        <article class="card">
+          <div>
+            <div class="auto-banner" style="background:${p.bannerBg};">
+              <div class="banner-badge">${p.bannerBadge}</div>
+              <div class="banner-title">${p.bannerTitle}</div>
+              <div class="banner-sub">${p.bannerSub}</div>
+            </div>
+            <span class="cat-tag">${p.category}</span>
+            <h2><a href="${p.url}">${p.title}</a></h2>
+            <p>${p.excerpt}</p>
+          </div>
+          <div class="card-meta">
+            <span>अपडेट: ${p.date}</span>
+            <a href="${p.url}" class="read-btn">पूरा पढ़ें →</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterPosts(cat, btn) {
       document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      document.querySelectorAll('#postsList .card').forEach(card => {
-        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
-      });
+      const filtered = (cat === 'all') ? POSTS_LIST : POSTS_LIST.filter(p => p.category === cat);
+      renderPosts(filtered);
     }
-    function searchCards() {
+
+    function searchPosts() {
       const q = document.getElementById('searchInput').value.toLowerCase();
-      document.querySelectorAll('#postsList .card').forEach(card => {
-        card.style.display = card.innerText.toLowerCase().includes(q) ? 'flex' : 'none';
-      });
+      const filtered = POSTS_LIST.filter(p =>
+        p.title.toLowerCase().includes(q) ||
+        p.excerpt.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q)
+      );
+      renderPosts(filtered);
+    }
+
+    if (typeof POSTS_LIST !== 'undefined') {
+      renderPosts(POSTS_LIST);
     }
   </script>
 </body>
-    </html>
+  </html>
   
