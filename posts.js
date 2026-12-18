@@ -6,9 +6,10 @@ const POSTS_LIST = [
     excerpt: "कई किसानों का e-KYC और खतौनी सही होने के बाद भी ₹2,000 की किस्त रुक जाती है। जानें बैंक की NPCI DBT मैपिंग और फार्मर आईडी से जुड़ा जरूरी नियम।",
     date: "16 दिसंबर 2026",
     bannerBg: "linear-gradient(135deg, #0f3d68 0%, #1b5e20 100%)",
-    bannerBadge: "🌾 सरकारी योजना गाइड 2026",
+    bannerBadge: "सरकारी योजना गाइड 2026",
     bannerTitle: "पीएम किसान सम्मान निधि",
-    bannerSub: "किस्त रुकने का कारण व NPCI समाधान"
+    bannerSub: "किस्त रुकने का कारण व NPCI समाधान",
+    bannerIcon: "🌾"
   },
   {
     url: "upi-autopay-band-kaise-kare.html",
@@ -17,8 +18,9 @@ const POSTS_LIST = [
     excerpt: "कई बार हम किसी ऐप का ₹1 या ₹2 का ट्रायल लेते हैं और अगले महीने से खाते से अपने आप पैसे कटने लगते हैं। जानें RBI के ई-मैंडेट नियम और बंद करने का तरीका।",
     date: "16 दिसंबर 2026",
     bannerBg: "linear-gradient(135deg, #092846 0%, #4a148c 100%)",
-    bannerBadge: "💳 फाइनेंस व UPI सुरक्षा 2026",
+    bannerBadge: "फाइनेंस व UPI सुरक्षा 2026",
     bannerTitle: "1 मिनट में बंद करें UPI AutoPay",
-    bannerSub: "₹1 फ्री ट्रायल के जाल से बचें"
+    bannerSub: "₹1 फ्री ट्रायल के जाल से बचें",
+    bannerIcon: "💳"
   }
 ];
