@@ -1,4 +1,20 @@
 const POSTS_LIST = [
+    {
+    url: "ayushman-card.html",
+    category: "सरकारी योजनाएं",
+    title: "आयुष्मान भारत कार्ड 2026: ₹5 लाख का मुफ्त इलाज पाने की पात्रता, जरूरी कागज़ात और घर बैठे कार्ड डाउनलोड करने का तरीका",
+    excerpt: "आयुष्मान भारत योजना (PM-JAY) के तहत पात्र परिवारों को सालाना ₹5 लाख तक का कैशलेस इलाज मिलता है। जानें ऑनलाइन e-KYC और कार्ड डाउनलोड करने का आसान तरीका।",
+    date: "19 दिसंबर 2026",
+    bannerBg: "linear-gradient(125deg, #0b2545 0%, #166534 100%)",
+    bannerBadge: "🏥 स्वास्थ्य योजना • 2026",
+    bannerTitle: "आयुष्मान भारत कार्ड",
+    bannerHighlight: "₹5 लाख मुफ्त इलाज!",
+    bannerSub: "e-KYC व डाउनलोड गाइड",
+    bannerFoot: "घर बैठे चेक करें",
+    bannerIcon: "🏥",
+    bannerAmt: "₹5 लाख",
+    bannerAmtSub: "कैशलेस कवर"
+  },
   {
     url: "pm-kisan-kist.html",
     category: "सरकारी योजनाएं",
