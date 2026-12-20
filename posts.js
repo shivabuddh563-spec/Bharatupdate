@@ -1,5 +1,21 @@
 const POSTS_LIST = [
-      {
+        {
+    title: "पैन-आधार लिंक 2026: घर बैठे 2 मिनट में स्टेटस चेक करें, वरना लग सकता है ₹1,000 जुर्माना",
+    url: "pan-aadhaar-link-status.html",
+    category: "फाइनेंस और UPI",
+    date: "20 दिसंबर 2026",
+    excerpt: "आपका पैन कार्ड कहीं बंद (Inoperative) तो नहीं हो गया? मोबाइल से फ्री में PAN-Aadhaar लिंक स्टेटस चेक करने और दोबारा चालू करने की पूरी हिंदी गाइड।",
+    bannerBg: "linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #b91c1c 100%)",
+    bannerBadge: "बैंकिंग अलर्ट • 2026",
+    bannerTitle: "पैन-आधार लिंक स्टेटस",
+    bannerHighlight: "2 मिनट में चेक करें!",
+    bannerSub: "इनऑपरेटिव पैन चालू करें",
+    bannerFoot: "फ्री चेक तरीका",
+    bannerIcon: "!",
+    bannerAmt: "₹1,000",
+    bannerAmtSub: "लेट फीस नियम"
+  },
+  {
     title: "सीएम कमल योजना 2026: ₹20,000 सीधी सहायता और ₹10 लाख तक ब्याज-मुक्त लोन, जानें पात्रता व आवेदन प्रक्रिया",
     url: "cm-kamal-yojana.html",
     category: "सरकारी योजनाएं",
