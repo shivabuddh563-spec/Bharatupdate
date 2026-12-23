@@ -1,5 +1,21 @@
 const POSTS_LIST = [
-           {
+             {
+    title: "UPI फ्रॉड से कैसे बचें 2026: ₹1,701 करोड़ की ठगी का बड़ा अलर्ट! 1930 हेल्पलाइन व सुरक्षा गाइड",
+    url: "upi-fraud-se-kaise-bache.html",
+    category: "फाइनेंस और UPI",
+    date: "23 दिसंबर 2026",
+    excerpt: "देश में 19.45 लाख UPI फ्रॉड मामलों के बाद बड़ा अलर्ट—ठगों के 4 नए तरीकों से कैसे बचें और ठगी होने पर पहले 2 घंटे में 1930 पर क्या करें।",
+    bannerBg: "linear-gradient(135deg, #450a0a 0%, #991b1b 55%, #dc2626 100%)",
+    bannerBadge: "साइबर अलर्ट • 2026",
+    bannerTitle: "UPI फ्रॉड से सावधान!",
+    bannerHighlight: "₹1,701 करोड़ ठगी!",
+    bannerSub: "अपना बैंक खाता कैसे बचाएं",
+    bannerFoot: "सुरक्षा गाइड",
+    bannerIcon: "!",
+    bannerAmt: "1930",
+    bannerAmtSub: "हेल्पलाइन नंबर"
+  },
+  {
     title: "सीएम कमल योजना बड़ा अपडेट 2026: 2.25 करोड़ पार पंजीकरण, आज ₹10,000 पहली किस्त व आखिरी तारीख का सच",
     url: "cm-kamal-yojana-update.html",
     category: "सरकारी योजनाएं",
